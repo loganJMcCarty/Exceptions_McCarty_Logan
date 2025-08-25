@@ -1,0 +1,14 @@
+C:\Users\LOGANMCCARTY\source\repos\Exceptions_McCarty_Logan\Exceptions_McCarty_Logan\bin\Debug\net8.0\Exceptions_McCarty_Logan.exe
+C:\Users\LOGANMCCARTY\source\repos\Exceptions_McCarty_Logan\Exceptions_McCarty_Logan\bin\Debug\net8.0\Exceptions_McCarty_Logan.deps.json
+C:\Users\LOGANMCCARTY\source\repos\Exceptions_McCarty_Logan\Exceptions_McCarty_Logan\bin\Debug\net8.0\Exceptions_McCarty_Logan.runtimeconfig.json
+C:\Users\LOGANMCCARTY\source\repos\Exceptions_McCarty_Logan\Exceptions_McCarty_Logan\bin\Debug\net8.0\Exceptions_McCarty_Logan.dll
+C:\Users\LOGANMCCARTY\source\repos\Exceptions_McCarty_Logan\Exceptions_McCarty_Logan\bin\Debug\net8.0\Exceptions_McCarty_Logan.pdb
+C:\Users\LOGANMCCARTY\source\repos\Exceptions_McCarty_Logan\Exceptions_McCarty_Logan\obj\Debug\net8.0\Exceptions_McCarty_Logan.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOGANMCCARTY\source\repos\Exceptions_McCarty_Logan\Exceptions_McCarty_Logan\obj\Debug\net8.0\Exceptions_McCarty_Logan.AssemblyInfoInputs.cache
+C:\Users\LOGANMCCARTY\source\repos\Exceptions_McCarty_Logan\Exceptions_McCarty_Logan\obj\Debug\net8.0\Exceptions_McCarty_Logan.AssemblyInfo.cs
+C:\Users\LOGANMCCARTY\source\repos\Exceptions_McCarty_Logan\Exceptions_McCarty_Logan\obj\Debug\net8.0\Exceptions_McCarty_Logan.csproj.CoreCompileInputs.cache
+C:\Users\LOGANMCCARTY\source\repos\Exceptions_McCarty_Logan\Exceptions_McCarty_Logan\obj\Debug\net8.0\Exceptions_McCarty_Logan.dll
+C:\Users\LOGANMCCARTY\source\repos\Exceptions_McCarty_Logan\Exceptions_McCarty_Logan\obj\Debug\net8.0\refint\Exceptions_McCarty_Logan.dll
+C:\Users\LOGANMCCARTY\source\repos\Exceptions_McCarty_Logan\Exceptions_McCarty_Logan\obj\Debug\net8.0\Exceptions_McCarty_Logan.pdb
+C:\Users\LOGANMCCARTY\source\repos\Exceptions_McCarty_Logan\Exceptions_McCarty_Logan\obj\Debug\net8.0\Exceptions_McCarty_Logan.genruntimeconfig.cache
+C:\Users\LOGANMCCARTY\source\repos\Exceptions_McCarty_Logan\Exceptions_McCarty_Logan\obj\Debug\net8.0\ref\Exceptions_McCarty_Logan.dll

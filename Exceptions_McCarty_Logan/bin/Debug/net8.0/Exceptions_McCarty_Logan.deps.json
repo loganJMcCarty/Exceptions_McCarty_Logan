@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Exceptions_McCarty_Logan/1.0.0": {
+        "runtime": {
+          "Exceptions_McCarty_Logan.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Exceptions_McCarty_Logan/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
